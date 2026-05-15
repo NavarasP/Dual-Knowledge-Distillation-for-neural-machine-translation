@@ -1,0 +1,99 @@
+13:02:25 | INFO | Loading faiss with AVX2 support.
+13:02:25 | INFO | Successfully loaded faiss with AVX2 support.
+13:02:25 | INFO | Device: cuda
+13:02:25 | INFO | Setting up task...
+13:02:25 | INFO | [de] dictionary: 10232 types
+13:02:25 | INFO | [en] dictionary: 10232 types
+13:02:25 | INFO | loaded 62,528 examples from: data-bin/iwslt14.de-en\train.de-en.de
+13:02:25 | INFO | loaded 62,528 examples from: data-bin/iwslt14.de-en\train.de-en.en
+13:02:25 | INFO | data-bin/iwslt14.de-en train de-en 62528 examples
+13:02:26 | INFO | loaded 62,528 examples from: data-bin/mono\train.de-None.de
+13:02:26 | INFO | Loaded 62528 monolingual sentences from data-bin/mono\train.de-None.de.
+13:02:26 | INFO | loaded 2,052 examples from: data-bin/iwslt14.de-en\valid.de-en.de
+13:02:26 | INFO | loaded 2,052 examples from: data-bin/iwslt14.de-en\valid.de-en.en
+13:02:26 | INFO | data-bin/iwslt14.de-en valid de-en 2052 examples
+13:02:26 | INFO | Train: 62528 bilingual pairs
+13:02:26 | INFO | Mono:  62528 sentences
+13:02:26 | INFO | Building model...
+13:02:27 | INFO | Model params: 16,363,776
+13:02:27 | INFO | Building kNN datastore...
+13:02:27 | INFO | Loading existing kNN datastore index …
+[KNNDatastore] Loading index from datastore/iwslt14_norm\faiss.index ...
+[KNNDatastore] Loaded index with 1355158 entries.
+13:02:29 | INFO | Building optimizer...
+13:02:32 | INFO | Starting training...
+13:02:32 | INFO | can_reuse_epoch_itr = True
+13:02:32 | INFO | reuse_dataloader = True
+13:02:32 | INFO | rebuild_batches = False
+13:02:32 | INFO | creating new batches for epoch 1
+C:\Users\navar\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\nn\functional.py:5849: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  warnings.warn(
+13:06:38 | INFO | step    100 | lr 9.91e-05 | beta 0.0000 | loss 8.7768 | CE 13812.4127 | kNN-KD 8.6748 | con 0.0000 | mono 0.0565
+13:19:48 | INFO | step    200 | lr 1.99e-04 | beta 0.0000 | loss 7.6622 | CE 11893.0253 | kNN-KD 7.4799 | con 0.0000 | mono 0.0198
+13:24:32 | INFO | step    300 | lr 2.99e-04 | beta 0.0000 | loss 7.4161 | CE 11925.7603 | kNN-KD 7.3574 | con 0.0000 | mono 0.0106
+15:22:33 | INFO | step    400 | lr 3.99e-04 | beta 0.0000 | loss 7.3429 | CE 11324.9694 | kNN-KD 7.3687 | con 0.0000 | mono 0.0032
+15:25:58 | INFO | step    500 | lr 4.99e-04 | beta 0.0000 | loss 7.2692 | CE 10789.9369 | kNN-KD 7.5023 | con 0.0000 | mono 0.0017
+15:30:01 | INFO | step    600 | lr 4.57e-04 | beta 0.0000 | loss 7.1618 | CE 11376.7605 | kNN-KD 7.7687 | con 0.0000 | mono 0.0007
+15:33:45 | INFO | step    700 | lr 4.23e-04 | beta 0.0000 | loss 6.9692 | CE 10568.4215 | kNN-KD 8.1176 | con 0.0000 | mono 0.0003
+15:37:29 | INFO | step    800 | lr 3.96e-04 | beta 0.0000 | loss 6.8400 | CE 10319.2253 | kNN-KD 8.3241 | con 0.0000 | mono 0.0001
+15:40:24 | INFO | can_reuse_epoch_itr = True
+15:41:15 | INFO | step    900 | lr 3.73e-04 | beta 0.0000 | loss 6.7174 | CE 10212.0912 | kNN-KD 8.3791 | con 0.0000 | mono 0.0001
+15:45:03 | INFO | step   1000 | lr 3.54e-04 | beta 0.0000 | loss 6.6391 | CE 9939.9284 | kNN-KD 8.4930 | con 0.0000 | mono 0.0000
+15:48:45 | INFO | step   1100 | lr 3.37e-04 | beta 0.0000 | loss 6.5728 | CE 10092.7247 | kNN-KD 8.5791 | con 0.0000 | mono 0.0000
+15:52:47 | INFO | step   1200 | lr 3.23e-04 | beta 0.0000 | loss 6.5320 | CE 10103.0433 | kNN-KD 8.6203 | con 0.0000 | mono 0.0000
+15:56:31 | INFO | step   1300 | lr 3.10e-04 | beta 0.0000 | loss 6.4878 | CE 9736.8647 | kNN-KD 8.5771 | con 0.0000 | mono 0.0000
+16:00:10 | INFO | step   1400 | lr 2.99e-04 | beta 0.0000 | loss 6.4488 | CE 9969.6415 | kNN-KD 8.6328 | con 0.0000 | mono 0.0000
+16:03:56 | INFO | step   1500 | lr 2.89e-04 | beta 0.0000 | loss 6.4099 | CE 10284.0640 | kNN-KD 8.6780 | con 0.0000 | mono 0.0000
+16:07:31 | INFO | step   1600 | lr 2.80e-04 | beta 0.0000 | loss 6.3625 | CE 9660.7112 | kNN-KD 8.7194 | con 0.0000 | mono 0.0000
+16:11:18 | INFO | step   1700 | lr 2.71e-04 | beta 0.0000 | loss 6.3673 | CE 10052.4589 | kNN-KD 8.7312 | con 0.0000 | mono 0.0000
+16:13:23 | INFO | can_reuse_epoch_itr = True
+16:15:07 | INFO | step   1800 | lr 2.64e-04 | beta 0.0000 | loss 6.3017 | CE 9946.7874 | kNN-KD 8.7642 | con 0.0000 | mono 0.0000
+16:18:31 | INFO | step   1900 | lr 2.57e-04 | beta 0.0000 | loss 6.3119 | CE 9645.9533 | kNN-KD 8.7878 | con 0.0000 | mono 0.0000
+16:22:10 | INFO | step   2000 | lr 2.50e-04 | beta 0.0000 | loss 6.2756 | CE 9565.0506 | kNN-KD 8.8263 | con 0.0000 | mono 0.0000
+16:25:35 | INFO | step   2100 | lr 2.44e-04 | beta 0.0000 | loss 6.2371 | CE 9854.5987 | kNN-KD 8.8405 | con 0.0000 | mono 0.0000
+16:29:00 | INFO | step   2200 | lr 2.38e-04 | beta 0.0000 | loss 6.2090 | CE 9595.0353 | kNN-KD 8.8579 | con 0.0000 | mono 0.0000
+16:32:12 | INFO | step   2300 | lr 2.33e-04 | beta 0.0000 | loss 6.2017 | CE 9673.3090 | kNN-KD 8.8761 | con 0.0000 | mono 0.0000
+16:35:29 | INFO | step   2400 | lr 2.28e-04 | beta 0.0000 | loss 6.1430 | CE 9413.6141 | kNN-KD 8.8998 | con 0.0000 | mono 0.0000
+16:38:39 | INFO | step   2500 | lr 2.24e-04 | beta 0.0000 | loss 6.1328 | CE 9379.1805 | kNN-KD 8.9000 | con 0.0000 | mono 0.0000
+16:41:53 | INFO | step   2600 | lr 2.19e-04 | beta 0.0000 | loss 6.1491 | CE 9699.3299 | kNN-KD 8.9058 | con 0.0000 | mono 0.0000
+16:42:57 | INFO | can_reuse_epoch_itr = True
+16:45:05 | INFO | step   2700 | lr 2.15e-04 | beta 0.0000 | loss 6.1021 | CE 9405.9662 | kNN-KD 8.9136 | con 0.0000 | mono 0.0000
+16:48:07 | INFO | step   2800 | lr 2.11e-04 | beta 0.0000 | loss 6.1024 | CE 9130.3378 | kNN-KD 8.9401 | con 0.0000 | mono 0.0000
+16:51:16 | INFO | step   2900 | lr 2.08e-04 | beta 0.0000 | loss 6.0181 | CE 9261.0338 | kNN-KD 8.9705 | con 0.0000 | mono 0.0000
+16:54:12 | INFO | step   3000 | lr 2.04e-04 | beta 0.0000 | loss 6.0347 | CE 8905.9702 | kNN-KD 8.9870 | con 0.0000 | mono 0.0000
+16:57:18 | INFO | step   3100 | lr 2.01e-04 | beta 0.0000 | loss 6.0146 | CE 9383.8924 | kNN-KD 8.9887 | con 0.0000 | mono 0.0000
+17:00:25 | INFO | step   3200 | lr 1.98e-04 | beta 0.0000 | loss 6.0227 | CE 9769.4617 | kNN-KD 9.0049 | con 0.0000 | mono 0.0000
+17:03:33 | INFO | step   3300 | lr 1.95e-04 | beta 0.0000 | loss 6.0167 | CE 9514.2649 | kNN-KD 9.0108 | con 0.0000 | mono 0.0000
+17:06:43 | INFO | step   3400 | lr 1.92e-04 | beta 0.0000 | loss 6.0071 | CE 9575.5141 | kNN-KD 9.0425 | con 0.0000 | mono 0.0000
+17:09:51 | INFO | step   3500 | lr 1.89e-04 | beta 0.0000 | loss 5.9099 | CE 8909.9902 | kNN-KD 9.0586 | con 0.0000 | mono 0.0000
+17:10:13 | INFO | can_reuse_epoch_itr = True
+17:13:01 | INFO | step   3600 | lr 1.86e-04 | beta 0.0000 | loss 5.9141 | CE 9106.4875 | kNN-KD 9.0688 | con 0.0000 | mono 0.0000
+17:16:35 | INFO | step   3700 | lr 1.84e-04 | beta 0.0000 | loss 5.9145 | CE 8998.2138 | kNN-KD 9.0854 | con 0.0000 | mono 0.0000
+17:20:10 | INFO | step   3800 | lr 1.81e-04 | beta 0.0000 | loss 5.9192 | CE 9065.7756 | kNN-KD 9.0784 | con 0.0000 | mono 0.0000
+17:23:47 | INFO | step   3900 | lr 1.79e-04 | beta 0.0000 | loss 5.8801 | CE 9190.6394 | kNN-KD 9.1063 | con 0.0000 | mono 0.0000
+17:27:22 | INFO | step   4000 | lr 1.77e-04 | beta 0.0000 | loss 5.8214 | CE 9095.3084 | kNN-KD 9.1263 | con 0.0000 | mono 0.0000
+17:30:53 | INFO | step   4100 | lr 1.75e-04 | beta 0.0000 | loss 5.8370 | CE 9260.7410 | kNN-KD 9.1252 | con 0.0000 | mono 0.0000
+17:34:14 | INFO | step   4200 | lr 1.73e-04 | beta 0.0000 | loss 5.8453 | CE 8661.3287 | kNN-KD 9.1478 | con 0.0000 | mono 0.0000
+17:37:31 | INFO | step   4300 | lr 1.71e-04 | beta 0.0000 | loss 5.8303 | CE 8789.5991 | kNN-KD 9.1515 | con 0.0000 | mono 0.0000
+17:40:24 | INFO | can_reuse_epoch_itr = True
+17:40:42 | INFO | step   4400 | lr 1.69e-04 | beta 0.0000 | loss 5.8007 | CE 9306.4875 | kNN-KD 9.1739 | con 0.0000 | mono 0.0000
+17:43:52 | INFO | step   4500 | lr 1.67e-04 | beta 0.0000 | loss 5.7774 | CE 9107.5894 | kNN-KD 9.1933 | con 0.0000 | mono 0.0000
+17:47:01 | INFO | step   4600 | lr 1.65e-04 | beta 0.0000 | loss 5.7400 | CE 8385.4801 | kNN-KD 9.1958 | con 0.0000 | mono 0.0000
+17:50:28 | INFO | step   4700 | lr 1.63e-04 | beta 0.0000 | loss 5.7734 | CE 9047.1073 | kNN-KD 9.1973 | con 0.0000 | mono 0.0000
+17:53:50 | INFO | step   4800 | lr 1.61e-04 | beta 0.0000 | loss 5.6832 | CE 8780.2665 | kNN-KD 9.2332 | con 0.0000 | mono 0.0000
+17:57:21 | INFO | step   4900 | lr 1.60e-04 | beta 0.0000 | loss 5.7379 | CE 8636.6144 | kNN-KD 9.2061 | con 0.0000 | mono 0.0000
+18:00:41 | INFO | step   5000 | lr 1.58e-04 | beta 0.0000 | loss 5.7831 | CE 8843.0590 | kNN-KD 9.2270 | con 0.0000 | mono 0.0000
+18:00:42 | INFO | Saved checkpoints/dkd_iwslt14\checkpoint_step5000.pt
+18:00:42 | INFO | can_reuse_epoch_itr = True
+18:00:42 | INFO | Training done. Saved checkpoints/dkd_iwslt14\checkpoint_final.pt
+18:00:42 | INFO | Running evaluation on test set...
+Traceback (most recent call last):
+  File "E:\Duk\S4\NLP\Project\run_training.py", line 421, in <module>
+    main()
+  File "E:\Duk\S4\NLP\Project\run_training.py", line 354, in main
+    evaluate(model, task, args, device)
+  File "E:\Duk\S4\NLP\Project\run_training.py", line 376, in evaluate
+    dataset=task.dataset("test"),
+  File "C:\Users\navar\AppData\Local\Programs\Python\Python310\lib\site-packages\fairseq\tasks\fairseq_task.py", line 163, in dataset
+    raise KeyError("Dataset not loaded: " + split)
+KeyError: 'Dataset not loaded: test'

@@ -1,0 +1,24 @@
+# Large data / model artifacts (too big for GitHub 100MB limit)
+datastore/
+data-raw/
+data-bin/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Logs (keep small ones, exclude huge generation outputs)
+results/dkd_iwslt14/generate.out
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
